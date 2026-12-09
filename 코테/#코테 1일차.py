@@ -77,7 +77,7 @@ def ppow(a,b):
 
 a=int(input("밑 입력: "))
 b=int(input("지수 입력: "))
-print("결과 =",ppow(a,b))
+print("결과 =",ppow(a,b)) 
 
 
 

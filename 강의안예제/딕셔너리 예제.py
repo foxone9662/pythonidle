@@ -87,7 +87,24 @@ print(value)
 
         
 
+scores={'국어':90,'수학':85,'영어':78,'과학':81}
 
+print("[과목별 점수]")
+
+
+
+
+oav=[]
+
+for subject,score in scores.items():
+    print(f"{subject}: {score}점")
+    if score>=80:
+        oav.append(score)
+
+
+
+print("[80점 이상 과목 평균]")
+print(f"{sum(oav)/len(oav):.2f}") 
      
 
     
