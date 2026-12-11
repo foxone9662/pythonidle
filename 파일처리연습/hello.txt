@@ -1,5 +1,0 @@
-hello!
-bye!
-once overwrite
-12345678
-wukong
