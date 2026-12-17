@@ -14,7 +14,7 @@ for i in range(1,a+1):
     else:
         print("%3d" %i,end="")
 
-
+'''
 #2번
 f=open("score.txt","r",encoding='UTF-8')
 print("파일 읽기 완료")
@@ -40,6 +40,7 @@ print("out.txt 저장 완료")
 
 f.close()
 x.close()
+'''
 
 #3번
 def hap(num):
@@ -54,7 +55,7 @@ def hap(num):
 
 
 
-
+'''
 #4번
 a=int(input("정수 입력:"))
 print("자릿수 합 =",hap(a))
@@ -86,20 +87,21 @@ for j in fruit:
         최빈개수=단어빈도
         최빈이름=j
 
+
     
 
         
 
 
 
-print(fruit)
+print(fruit) 
 print("총 단어 수 =",cnt)
 print("종류 =",len(fruit))
 print(f"가장 많이 나온 단어 = {최빈이름} ({최빈개수}회)")
 
 
-f.close()
-
+f.close() 
+'''
     
     
     

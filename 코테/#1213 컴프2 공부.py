@@ -21,9 +21,6 @@ while True:
        
             
         break
-    
- 
-
 
     else:
         y=int(input("개수 입력:"))
@@ -48,10 +45,6 @@ def ppow(a,b):
         
         return s
 
-        
-        
-
-
 
 x=int(input("밑 입력:"))
 y=int(input("지수 입력:"))
@@ -67,11 +60,10 @@ p=0
 while True:
     x=input("이름 입력(종료:엔터): ")
     
-    
     if x=="":
         print("--- 성적표 ---")
         for i,j in f.items():
-            print(f"{i} : {j:>3}")
+            print(f"{i} : {j}")
             s+=j
         print("-"*15)
 
@@ -84,15 +76,9 @@ while True:
         for k in f.values():
             if k>=s/len(f):
                 p+=1
-        print(f"평균 이상 = {p}명")
-        
-            
+        print(f"평균 이상 = {p}명")  
 
         break
-        
-        
-        
-
 
     else:
         y=int(input("점수 입력:"))
@@ -130,7 +116,7 @@ while True:
 
 
 def op(num):
-    s=0
+    
     
     if num==0:
         print("바닥 도착")
@@ -147,8 +133,6 @@ def op(num):
 
 a=int(input("수 입력:"))
 print(f"1부터 {a}까지의 합 =",op(a))
-        
-        
         
 
 f={}
@@ -174,15 +158,7 @@ while True:
         print(f"국어 평균 ={국어합/len(f):.2f}")
         print(f"영어 평균 ={영어합/len(f):.2f}")
         break
-    
-        
 
-             
-        
-            
-
-
-    
 
     else:
         f[x]=[]
@@ -192,6 +168,8 @@ while True:
 
     f[x].append(y)
     f[x].append(z)
+
+
 
 lis=[]
 while True:
@@ -209,9 +187,6 @@ while True:
 
         break
 
-
-
-
     else:
         a=x.split()
         lis.append(a)
@@ -220,14 +195,13 @@ while True:
 
 
 def hap(num):
-    s=0
+    
     if num==0:
         return 0
     else:
         print(num,"->",num%10)
         s=hap(num//10)
         return s+(num%10)
-
 
 
 

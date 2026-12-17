@@ -1,4 +1,4 @@
-'''
+
 A={'수학','영어','과학'}
 B={'영어','미술','체육'}
 
@@ -8,7 +8,7 @@ print(A|B)
 print((A|B)-(A&B))
 
 
-
+'''
 PI=3.14
 
 
@@ -33,7 +33,7 @@ print(name)
 print(age)
 print(major)
 
-
+'''
 s=[[50,60,70],
    [40,45,48],
    [42,52,66]]
@@ -53,7 +53,7 @@ for i in range(3):
                 m=s[i][j]
         t+=s[j][i]
         u+=s[i][j]
-    print(f"{i}열 합:{t}")
+    print(f"{i+1}열 합:{t}")
         
 
     
@@ -67,7 +67,7 @@ print(M)
 print(m)
 
 
-
+###
 num=[1,2,3,4,5]
 
 result=lambda x:x*2
@@ -75,7 +75,7 @@ print(list(map(result,num)))
 result1=lambda x:str(x)
 print(list(map(result1,num)))
 
-
+###
 a=[1,2,3,4]
 b=[10,20,30,40]
 words=['apple','banana']
@@ -89,7 +89,7 @@ print(list(map(result2,words)))
 
 
 
-
+###
 p=[2000,3000,4500,10000]
 
 result=lambda x:int(x*(0.75))
@@ -98,7 +98,7 @@ print(list(map(result,p)))
 
 s=list(map(result,p))
 print(sum(s))
-
+###
 sc=[88,55,91,72,49]
 
 result=lambda x: 'pass' if x>=60 else 'fail'
@@ -184,6 +184,7 @@ lst = []
 lst.append(Prod("사과", 1000))
 lst.append(Prod("바나나", 2000))
 lst.append(Prod("포도", 3000))
+print(lst)
 
 total = 0
 for p in lst:
@@ -211,7 +212,7 @@ while True:
         print("-"*10)
 
 
-'''
+
         
 
 
